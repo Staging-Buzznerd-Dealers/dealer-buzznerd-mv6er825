@@ -61,7 +61,8 @@
                   },
                   "styles": {
                     "base": {
-                      "textColor": "#d14242"
+                      "textColor": "#d14242",
+                      "lineHeight": 10
                     }
                   }
                 },
