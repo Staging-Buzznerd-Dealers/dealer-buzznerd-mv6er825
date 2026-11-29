@@ -61,8 +61,7 @@
                   },
                   "styles": {
                     "base": {
-                      "textColor": "#d14242",
-                      "fontSize": 85
+                      "textColor": "#d14242"
                     }
                   }
                 },
@@ -505,7 +504,7 @@
                   "id": "service-text",
                   "type": "text",
                   "props": {
-                    "text": "Factory-trained technicians, genuine parts, and same-week appointments to keep your trucks on the road longer.",
+                    "text": "Factory-trained technicians, genuine parts, and same-week appointments to keep your trucks on the road longer. ABC",
                     "width": "full"
                   },
                   "styles": {
