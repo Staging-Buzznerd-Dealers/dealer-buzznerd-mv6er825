@@ -67,7 +67,7 @@
                       "total": 10,
                       "page": 1,
                       "pageCount": 1,
-                      "viewAllHref": null,
+                      "viewAllHref": "/blog",
                       "posts": [
                         {
                           "slug": "understanding-next-generation-electric-vehicles-for-trucking",
@@ -238,24 +238,13 @@
                               "href": "/blog/tag/heavy-duty-trucks"
                             }
                           ]
-                        },
-                        {
-                          "slug": "welcome",
-                          "href": "/blog/welcome",
-                          "title": "Welcome to our new site",
-                          "excerpt": "A faster site, live inventory, and easier ways to reach the right department.",
-                          "date": "2026-08-01",
-                          "image": {
-                            "src": "https://vendure.ai4dealerships.com/assets/source/57/dms-ed8d8b8c9456.jpg",
-                            "alt": "dms-ed8d8b8c9456.jpg"
-                          },
-                          "tags": []
                         }
                       ]
                     },
                     "config": {
                       "showImage": true,
-                      "showAuthor": true
+                      "showAuthor": true,
+                      "limit": 9
                     },
                     "part": "count"
                   }
