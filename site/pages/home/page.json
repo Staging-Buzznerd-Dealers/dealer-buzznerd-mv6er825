@@ -61,8 +61,8 @@
                   },
                   "styles": {
                     "base": {
-                      "fontSize": 40,
-                      "textColor": "#d14242"
+                      "textColor": "#d14242",
+                      "fontSize": 85
                     }
                   }
                 },
