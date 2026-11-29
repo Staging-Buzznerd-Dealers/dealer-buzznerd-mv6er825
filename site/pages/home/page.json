@@ -507,6 +507,11 @@
                   "props": {
                     "text": "Factory-trained technicians, genuine parts, and same-week appointments to keep your trucks on the road longer.",
                     "width": "full"
+                  },
+                  "styles": {
+                    "base": {
+                      "fontSize": 35
+                    }
                   }
                 },
                 {
