@@ -58,6 +58,12 @@
                   "props": {
                     "text": "Summit Ridge Truck Center is a full-service commercial truck dealer for Texas and Oklahoma, offering new and used Class 8 trucks, certified service, and OEM parts to keep your fleet moving.",
                     "width": "full"
+                  },
+                  "styles": {
+                    "base": {
+                      "fontSize": 40,
+                      "textColor": "#d14242"
+                    }
                   }
                 },
                 {
