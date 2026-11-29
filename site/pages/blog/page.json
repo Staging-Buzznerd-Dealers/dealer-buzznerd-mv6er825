@@ -139,7 +139,12 @@
                             "src": "https://vendure.ai4dealerships.com/assets/source/a4/1.1__02.jpg",
                             "alt": "1.1__02.jpg"
                           },
-                          "tags": []
+                          "tags": [
+                            {
+                              "label": "Heavy Duty Trucks",
+                              "href": "/blog/tag/heavy-duty-trucks"
+                            }
+                          ]
                         },
                         {
                           "slug": "preventive-maintenance-101",
@@ -151,7 +156,12 @@
                             "src": "/images/post-preventive-maintenance.webp",
                             "alt": "Preventive maintenance 101: when to schedule, when to react"
                           },
-                          "tags": []
+                          "tags": [
+                            {
+                              "label": "Heavy Duty Trucks",
+                              "href": "/blog/tag/heavy-duty-trucks"
+                            }
+                          ]
                         },
                         {
                           "slug": "spec-your-next-truck",
@@ -163,7 +173,12 @@
                             "src": "/images/post-spec-your-truck.webp",
                             "alt": "Spec’ing your next truck: matching truck to route the right way"
                           },
-                          "tags": []
+                          "tags": [
+                            {
+                              "label": "Heavy Duty Trucks",
+                              "href": "/blog/tag/heavy-duty-trucks"
+                            }
+                          ]
                         },
                         {
                           "slug": "training-the-next-generation",
@@ -175,7 +190,12 @@
                             "src": "/images/post-technician-training.webp",
                             "alt": "Training the next generation: how we invest in our technicians"
                           },
-                          "tags": []
+                          "tags": [
+                            {
+                              "label": "Heavy Duty Trucks",
+                              "href": "/blog/tag/heavy-duty-trucks"
+                            }
+                          ]
                         },
                         {
                           "slug": "welcome",
