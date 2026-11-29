@@ -61,8 +61,9 @@
     "url": "/store/parts",
     "style": "primary",
     "intent": "browse-parts",
-    "newTab": false,
-    "active": true
+    "newTab": true,
+    "active": true,
+    "showIcon": true
   },
   {
     "id": "get-financing",
