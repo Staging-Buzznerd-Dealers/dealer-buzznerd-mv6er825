@@ -64,11 +64,32 @@
                     "snapshot": {
                       "heading": "",
                       "tagLabels": [],
-                      "total": 9,
+                      "total": 10,
                       "page": 1,
                       "pageCount": 1,
                       "viewAllHref": null,
                       "posts": [
+                        {
+                          "slug": "understanding-next-generation-electric-vehicles-for-trucking",
+                          "href": "/blog/understanding-next-generation-electric-vehicles-for-trucking",
+                          "title": "Understanding Next Generation Electric Vehicles for Trucking",
+                          "excerpt": "Explore the advancements in next generation electric vehicles and their impact on the trucking industry.",
+                          "date": "2026-11-29",
+                          "image": {
+                            "src": "https://vendure.ai4dealerships.com/assets/source/f5/1001157_09__02.webp",
+                            "alt": "1001157_09__02.webp"
+                          },
+                          "tags": [
+                            {
+                              "label": "EV",
+                              "href": "/blog/tag/ev"
+                            },
+                            {
+                              "label": "Heavy Duty Trucks",
+                              "href": "/blog/tag/heavy-duty-trucks"
+                            }
+                          ]
+                        },
                         {
                           "slug": "understanding-heavy-weight-diesel-trucks-for-your-work-needs",
                           "href": "/blog/understanding-heavy-weight-diesel-trucks-for-your-work-needs",
