@@ -94,7 +94,7 @@
               "type": "label",
               "ref": null,
               "url": null,
-              "newTab": true,
+              "newTab": false,
               "showIcon": true,
               "icon": null,
               "children": [
@@ -114,7 +114,7 @@
                   "type": "url",
                   "ref": null,
                   "url": "/#contact",
-                  "newTab": true,
+                  "newTab": false,
                   "showIcon": true,
                   "icon": null,
                   "children": []
