@@ -11,7 +11,7 @@
           "type": "inventory",
           "ref": "inventory?type=truck",
           "url": null,
-          "newTab": true,
+          "newTab": false,
           "showIcon": true,
           "icon": {
             "src": "https://vendure.ai4dealerships.com/assets/source/18/save-svgrepo-com__02.svg",
@@ -37,7 +37,7 @@
                   "type": "inventory",
                   "ref": "inventory",
                   "url": null,
-                  "newTab": true,
+                  "newTab": false,
                   "showIcon": true,
                   "icon": {
                     "src": "https://vendure.ai4dealerships.com/assets/source/c3/tick-square-svgrepo-com__02.svg",
@@ -493,6 +493,7 @@
           "ref": null,
           "url": null,
           "newTab": true,
+          "showIcon": true,
           "icon": null,
           "children": [
             {
@@ -525,8 +526,7 @@
               "icon": null,
               "children": []
             }
-          ],
-          "showIcon": true
+          ]
         }
       ]
     },
