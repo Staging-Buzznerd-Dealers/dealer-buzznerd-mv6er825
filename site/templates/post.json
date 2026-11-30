@@ -129,12 +129,86 @@
               },
               "children": [
                 {
-                  "id": "postsList",
-                  "type": "postsList",
+                  "id": "widget",
+                  "type": "widget",
                   "props": {
-                    "headingLevel": 2,
-                    "count": 3,
-                    "showDates": true
+                    "widget": "post-feed",
+                    "snapshot": {
+                      "heading": "",
+                      "tagLabels": [],
+                      "total": 10,
+                      "page": 1,
+                      "pageCount": 1,
+                      "viewAllHref": "/blog",
+                      "posts": [
+                        {
+                          "slug": "understanding-next-generation-electric-vehicles-for-trucking",
+                          "href": "/blog/understanding-next-generation-electric-vehicles-for-trucking",
+                          "title": "Understanding Next Generation Electric Vehicles for Trucking",
+                          "excerpt": "Explore the advancements in next generation electric vehicles and their impact on the trucking industry.",
+                          "date": "2026-11-29",
+                          "image": {
+                            "src": "https://vendure.ai4dealerships.com/assets/source/f5/1001157_09__02.webp",
+                            "alt": "1001157_09__02.webp"
+                          },
+                          "tags": [
+                            {
+                              "label": "EV",
+                              "href": "/blog/tag/ev"
+                            },
+                            {
+                              "label": "Heavy Duty Trucks",
+                              "href": "/blog/tag/heavy-duty-trucks"
+                            }
+                          ]
+                        },
+                        {
+                          "slug": "understanding-heavy-weight-diesel-trucks-for-your-work-needs",
+                          "href": "/blog/understanding-heavy-weight-diesel-trucks-for-your-work-needs",
+                          "title": "Understanding Heavy Weight Diesel Trucks for Your Work Needs",
+                          "excerpt": "This post explores the benefits and features of heavy weight diesel trucks, essential for owner-operators focusing on demanding tasks.",
+                          "date": "2026-11-29",
+                          "image": {
+                            "src": "https://vendure.ai4dealerships.com/assets/source/f5/1001157_09__02.webp",
+                            "alt": "1001157_09__02.webp"
+                          },
+                          "tags": [
+                            {
+                              "label": "Heavy Duty Trucks",
+                              "href": "/blog/tag/heavy-duty-trucks"
+                            },
+                            {
+                              "label": "Truck",
+                              "href": "/blog/tag/truck"
+                            }
+                          ]
+                        },
+                        {
+                          "slug": "maintenance-tips-for-electric-trucks-and-trailers-copy",
+                          "href": "/blog/maintenance-tips-for-electric-trucks-and-trailers-copy",
+                          "title": "Maintenance Tips for Electric Trucks and Trailers (copy)",
+                          "excerpt": "Learn essential maintenance practices for keeping your electric trucks and trailers in optimal condition and extending their lifespan.",
+                          "date": "2026-11-28",
+                          "image": {
+                            "src": "https://vendure.ai4dealerships.com/assets/source/b0/dms-134a61a54e9d.jpg",
+                            "alt": "dms-134a61a54e9d.jpg"
+                          },
+                          "tags": [
+                            {
+                              "label": "EV",
+                              "href": "/blog/tag/ev"
+                            },
+                            {
+                              "label": "Truck",
+                              "href": "/blog/tag/truck"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "config": {
+                      "limit": 3
+                    }
                   }
                 }
               ]
