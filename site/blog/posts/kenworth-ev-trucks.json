@@ -1,0 +1,71 @@
+{
+  "slug": "kenworth-ev-trucks",
+  "title": "Kenworth EV Trucks",
+  "description": "",
+  "status": "draft",
+  "date": "2026-12-02",
+  "coverImage": null,
+  "nodes": [
+    {
+      "id": "main-section",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 7
+      },
+      "children": [
+        {
+          "id": "main-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "main-column",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ev-heading",
+                  "type": "heading",
+                  "props": {
+                    "text": "Kenworth EV Trucks",
+                    "headingLevel": 1,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "ev-text",
+                  "type": "text",
+                  "props": {
+                    "text": "Explore the future of transportation with Kenworth's Electric Vehicles. Combining efficiency, power, and state-of-the-art technology, Kenworth EV Trucks are paving the way for a sustainable future.",
+                    "align": "center",
+                    "width": "prose"
+                  }
+                },
+                {
+                  "id": "ev-button",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "browse-inventory",
+                        "style": "primary"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
