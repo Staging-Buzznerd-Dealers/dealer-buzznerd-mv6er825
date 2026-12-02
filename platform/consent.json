@@ -60,7 +60,7 @@
   "buttonTextColor": "#ffffff",
   "textColor": "#0f0f0f",
   "backgroundColor": "#ffffff",
-  "fontFamily": "inherit",
+  "fontFamily": "INTL Text",
   "fontSize": 14,
   "defaultOn": [],
   "necessaryCategories": [],
