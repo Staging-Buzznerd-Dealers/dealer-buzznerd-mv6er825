@@ -64,6 +64,59 @@
               ]
             }
           ]
+        },
+        {
+          "id": "row",
+          "type": "row",
+          "props": {
+            "gap": 6
+          },
+          "children": [
+            {
+              "id": "column",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "image",
+                  "type": "image",
+                  "props": {
+                    "width": "full",
+                    "image": {
+                      "src": "https://vendure.ai4dealerships.com/assets/source/f5/1001157_09__02.webp",
+                      "alt": "1001157_09__02.webp",
+                      "width": 2000,
+                      "height": 2667
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "column-2",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "image-2",
+                  "type": "image",
+                  "props": {
+                    "width": "full",
+                    "image": {
+                      "src": "https://vendure.ai4dealerships.com/assets/source/b1/1001157_01__02.webp",
+                      "alt": "1001157_01__02.webp",
+                      "width": 2000,
+                      "height": 1500
+                    }
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     }
