@@ -177,12 +177,12 @@
                   "price": "$132,500",
                   "facts": [
                     {
-                      "label": "Condition",
-                      "value": "New"
-                    },
-                    {
                       "label": "Year",
                       "value": "2025"
+                    },
+                    {
+                      "label": "Condition",
+                      "value": "New"
                     },
                     {
                       "label": "Availability",
@@ -229,12 +229,12 @@
                   "price": "$132,500",
                   "facts": [
                     {
-                      "label": "Condition",
-                      "value": "New"
-                    },
-                    {
                       "label": "Year",
                       "value": "2025"
+                    },
+                    {
+                      "label": "Condition",
+                      "value": "New"
                     },
                     {
                       "label": "Availability",
@@ -2254,12 +2254,12 @@
                   "price": "$132,500",
                   "facts": [
                     {
-                      "label": "Condition",
-                      "value": "New"
-                    },
-                    {
                       "label": "Year",
                       "value": "2025"
+                    },
+                    {
+                      "label": "Condition",
+                      "value": "New"
                     },
                     {
                       "label": "Availability",
@@ -2306,12 +2306,12 @@
                   "price": "$132,500",
                   "facts": [
                     {
-                      "label": "Condition",
-                      "value": "New"
-                    },
-                    {
                       "label": "Year",
                       "value": "2025"
+                    },
+                    {
+                      "label": "Condition",
+                      "value": "New"
                     },
                     {
                       "label": "Availability",
