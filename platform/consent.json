@@ -195,7 +195,7 @@
       "category": "marketing",
       "pattern": "connect.facebook.net|facebook.com/tr",
       "httpOnly": false,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "ck_6a734ee35209b",
