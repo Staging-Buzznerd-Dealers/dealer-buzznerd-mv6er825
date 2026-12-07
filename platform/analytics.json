@@ -1,5 +1,5 @@
 {
-  "runtimeVersion": "4.26.4",
+  "runtimeVersion": "4.28.0",
   "vocabularies": {
     "pageTypes": [
       "Home",
@@ -95,7 +95,8 @@
           "listing": "Vehicle Listing",
           "parts": "Parts",
           "not-found": "Page Not Found",
-          "detail": "Vehicle Details"
+          "detail": "Vehicle Details",
+          "other": "Showroom"
         }
       },
       "bootstrap": {
@@ -132,7 +133,8 @@
             "listing": "Vehicle Listing",
             "parts": "Parts",
             "not-found": "Page Not Found",
-            "detail": "Vehicle Details"
+            "detail": "Vehicle Details",
+            "other": "Showroom"
           }
         },
         "pageAllowed": {
