@@ -95,7 +95,8 @@
           "listing": "Vehicle Listing",
           "parts": "Parts",
           "not-found": "Page Not Found",
-          "detail": "Vehicle Details"
+          "detail": "Vehicle Details",
+          "other": "Showroom"
         }
       },
       "bootstrap": {
@@ -132,7 +133,8 @@
             "listing": "Vehicle Listing",
             "parts": "Parts",
             "not-found": "Page Not Found",
-            "detail": "Vehicle Details"
+            "detail": "Vehicle Details",
+            "other": "Showroom"
           }
         },
         "pageAllowed": {
