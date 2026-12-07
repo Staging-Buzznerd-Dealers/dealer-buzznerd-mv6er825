@@ -218,6 +218,17 @@
       "pattern": "https://tagging-staging.shiftdigitalapps.io/scripts/sdim.js?containerId=INTERNATIONALMOTORS&dl=sdim",
       "httpOnly": false,
       "enabled": true
+    },
+    {
+      "id": "ck_izeok9pf",
+      "name": "Test01",
+      "domain": "",
+      "duration": "",
+      "description": "",
+      "category": "functional",
+      "pattern": "abc.com/s.js",
+      "httpOnly": false,
+      "enabled": true
     }
   ]
 }
