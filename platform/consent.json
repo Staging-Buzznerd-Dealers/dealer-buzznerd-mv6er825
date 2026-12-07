@@ -1,45 +1,11 @@
 {
-  "mode": "opt-in",
+  "mode": "opt-out",
   "version": 1,
   "expiryDays": 365,
   "categories": [
-    "functional",
     "analytics",
     "marketing"
   ],
-  "text": {
-    "title": "We value your privacy",
-    "body": "We use essential cookies and similar technologies to operate, secure, and provide core website features. These technologies remain active because they are necessary for the website to function. With your permission, we also use optional technologies to analyze website traffic, personalize content, and support advertising. Select Accept All to allow optional technologies, Reject All to use only those necessary for website functionality, or Customize to manage your preferences.",
-    "acceptAll": "Accept All",
-    "rejectAll": "Reject All",
-    "preferences": "Customize",
-    "save": "Save My Preferences",
-    "preferencesTitle": "Customize Consent Preferences",
-    "prefsIntro": "We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below.",
-    "settingsButton": "Manage consent",
-    "policyLabel": "Privacy Policy",
-    "gpcConfirmation": "Your Global Privacy Control opt-out signal was detected and honored.",
-    "dnsLabel": "Do Not Sell or Share My Personal Information",
-    "dnsConfirmation": "You have opted out of the sale/sharing of your personal information."
-  },
-  "categoryText": {
-    "essential": {
-      "label": "Necessary",
-      "description": "Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data."
-    },
-    "functional": {
-      "label": "Functional",
-      "description": "Functional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features."
-    },
-    "analytics": {
-      "label": "Analytics",
-      "description": "Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics such as the number of visitors, bounce rate, traffic source, etc."
-    },
-    "marketing": {
-      "label": "Advertisement",
-      "description": "Advertisement cookies are used to provide visitors with customized advertisements based on the pages you visited previously and to analyze the effectiveness of the ad campaigns."
-    }
-  },
   "revisitButton": true,
   "showReject": true,
   "showPreferences": true,
@@ -56,13 +22,135 @@
   "position": "bottom",
   "theme": "light",
   "revisitPosition": "bottom-left",
-  "primaryColor": "#0a3d70",
+  "primaryColor": "#ff7144",
   "buttonTextColor": "#ffffff",
   "textColor": "#0f0f0f",
   "backgroundColor": "#ffffff",
   "fontFamily": "INTL Text",
-  "fontSize": 14,
+  "fontSize": 16,
   "defaultOn": [],
   "necessaryCategories": [],
-  "cookies": []
+  "cookies": [
+    {
+      "id": "ck_bz_consent",
+      "name": "bz_consent",
+      "domain": "",
+      "duration": "1 year",
+      "description": "Stores the visitor's cookie consent choices for this site.",
+      "category": "essential",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_bz_vid",
+      "name": "bz_vid",
+      "domain": "",
+      "duration": "1 year",
+      "description": "Identifies a returning visitor so this site can count unique visits.",
+      "category": "analytics",
+      "pattern": "",
+      "httpOnly": true,
+      "enabled": true
+    },
+    {
+      "id": "ck_bz_sid",
+      "name": "bz_sid",
+      "domain": "",
+      "duration": "30 minutes",
+      "description": "Groups the pages a visitor views in one visit.",
+      "category": "analytics",
+      "pattern": "",
+      "httpOnly": true,
+      "enabled": true
+    },
+    {
+      "id": "ck_ga",
+      "name": "_ga",
+      "domain": ".google-analytics.com",
+      "duration": "2 years",
+      "description": "Google Analytics cookie used to distinguish unique users.",
+      "category": "analytics",
+      "pattern": "google-analytics.com|googletagmanager.com|analytics.google.com|stats.g.doubleclick.net",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_gid",
+      "name": "_gid",
+      "domain": ".google-analytics.com",
+      "duration": "1 day",
+      "description": "Google Analytics cookie used to distinguish users.",
+      "category": "analytics",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_hjsessionuser",
+      "name": "_hjSessionUser",
+      "domain": ".hotjar.com",
+      "duration": "1 year",
+      "description": "Hotjar cookie set when a user first lands on a page.",
+      "category": "analytics",
+      "pattern": "hotjar.com",
+      "httpOnly": false,
+      "enabled": false
+    },
+    {
+      "id": "ck_fbp",
+      "name": "_fbp",
+      "domain": "",
+      "duration": "3 months",
+      "description": "Meta (Facebook) Pixel cookie used to deliver and measure advertising.",
+      "category": "marketing",
+      "pattern": "connect.facebook.net|facebook.com/tr",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_gcl_au",
+      "name": "_gcl_au",
+      "domain": "",
+      "duration": "3 months",
+      "description": "Google Ads / DoubleClick conversion cookie.",
+      "category": "marketing",
+      "pattern": "googleadservices.com|googlesyndication.com|doubleclick.net|google.com/ads",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_uag4lmw6",
+      "name": "PHPSESSID",
+      "domain": "",
+      "duration": "session",
+      "description": "This cookie is native to PHP applications. The cookie stores and identifies a user's unique session ID to manage user sessions on the website. The cookie is a session cookie and will be deleted when all the browser windows are closed.",
+      "category": "essential",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_iy9euwx8",
+      "name": "cookie-law-info",
+      "domain": "",
+      "duration": "1 years",
+      "description": "Stores the user's cookie consent preferences.",
+      "category": "essential",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_dgx2hba8",
+      "name": "_ckyGcm",
+      "domain": "",
+      "duration": "1 years",
+      "description": "Stores the Google Consent Mode state used by Buzznerd consent.",
+      "category": "essential",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    }
+  ]
 }
