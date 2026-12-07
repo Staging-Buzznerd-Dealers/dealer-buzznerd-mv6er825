@@ -85,7 +85,7 @@
       "category": "essential",
       "pattern": "",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_6a6b1a635ce4f",
@@ -118,7 +118,7 @@
       "category": "essential",
       "pattern": "youtube.com",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_6a6b1ad127c54",
@@ -129,7 +129,7 @@
       "category": "essential",
       "pattern": "youtube.com",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_6a6b1af77274f",
@@ -140,7 +140,7 @@
       "category": "essential",
       "pattern": "youtube.com",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_6a6b1bfbc895b",
