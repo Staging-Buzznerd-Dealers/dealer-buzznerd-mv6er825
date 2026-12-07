@@ -718,10 +718,7 @@ if (blogSettings.enabled && posts.length) {
       );
     }
 
-    // A dealer's own page at the blog address (the default `/blog` page, with its Post Feed)
-    // is the index; the generated list below is only the fallback for a site without one.
     const indexChrome = chromeFor({ kind: 'blog' });
-    if (!emitted.some((p) => p.path === base))
     write(
       `${base.slice(1)}/index.html`,
       renderShell({
@@ -753,45 +750,6 @@ ${posts
         noindex: false,
       }),
     );
-  }
-}
-
-/* ---------------------------------------------------------------- post page
-
-   Posts live in the platform database and are read when the page is viewed, so a post
-   published tomorrow, or taken down today, needs no rebuild. One static shell serves every
-   address under the blog — `vercel.json` rewrites `/blog/:slug` to it — and
-   `client/widgets.js` fills it from the live post, drawing the post's blocks with the same
-   renderer the build uses (copied to /partials/renderer, loaded only on these pages).
-   Posts authored as files (`site/blog/posts`) are real files and win over the rewrite. */
-if (blogSettings.enabled) {
-  const shellNodes = parseDocument(readJsonIf(join(BLOG, 'post-page.json'), { version: 2, nodes: [] })).nodes;
-  if (shellNodes.length) {
-    const shell = renderWithTemplate({ kind: 'post', slug: '_post' }, shellNodes);
-    write(
-      `${blogBase.slice(1)}/_post/index.html`,
-      renderShell({
-        custom: CUSTOM,
-        config,
-        fontsHref: FONTS_HREF,
-        fontPreload: FONT_PRELOAD,
-        chrome: { header: shell.header, footer: shell.footer },
-        storefrontPrefix: PREFIX,
-        title: blogSettings.title || 'News',
-        description: config.seo.defaultDescription,
-        canonical: `${config.url}${blogBase}`,
-        bodyHtml: `<article>${shell.body}</article>`,
-        pageCss: [shell.styles, shell.nodeStyles].filter(Boolean).join('\n'),
-        pageJs: shell.scripts ?? [],
-        ogImage: null,
-        noindex: false,
-        analyticsPage: { pageType: POST_PAGE_TYPE },
-      }),
-    );
-    cpSync(RENDERER, join(DIST, 'partials', 'renderer'), {
-      recursive: true,
-      filter: (src) => !/\.spec\.mjs$/.test(src) && !/[\\/]client$/.test(src),
-    });
   }
 }
 

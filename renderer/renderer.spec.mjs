@@ -443,6 +443,35 @@ test('button fields style the button, not the block that places it', () => {
   );
 });
 
+test('type set on a Text or Heading block reaches its words, past blocks.css', () => {
+  const css = compileNodeStyles([
+    { id: 't1', type: 'text', props: {}, styles: { base: { fontSize: 22, lineHeight: 1.8 }, mobile: { fontSize: 18 } } },
+    { id: 'h1', type: 'heading', props: {}, styles: { base: { fontSize: 56, fontWeight: '400', letterSpacing: -1 } } },
+  ]);
+  // blocks.css sizes `.bz-block p` and `.bz-block h2` directly, so the wrapper's own
+  // font-size never showed: the words need a rule of their own.
+  assert.match(
+    css,
+    /\[data-bz-node="t1"\]\[data-bz-node\] :is\(h1, h2, h3, h4, h5, h6, p\):not\(\.bz-eyebrow\)\{font-size:22px;line-height:1\.8\}/,
+  );
+  assert.match(
+    css,
+    /@media \(max-width: 640px\)\{.*\[data-bz-node="t1"\]\[data-bz-node\] :is\([^)]*\):not\(\.bz-eyebrow\)\{font-size:18px\}/,
+  );
+  assert.match(css, /\[data-bz-node="h1"\]\[data-bz-node\] :is\([^)]*\):not\(\.bz-eyebrow\)\{font-size:56px;font-weight:400;letter-spacing:-1px\}/);
+});
+
+test('type set on a section or hero stays on the node, keeping its heading hierarchy', () => {
+  const css = compileNodeStyles([
+    { id: 'sec', type: 'section', props: {}, styles: { base: { fontSize: 20 } } },
+    { id: 'hero', type: 'hero', props: {}, styles: { base: { fontSize: 20 } } },
+  ]);
+  assert.equal(
+    css,
+    '[data-bz-node="sec"][data-bz-node]{font-size:20px}\n[data-bz-node="hero"][data-bz-node]{font-size:20px}',
+  );
+});
+
 test('a document that targets nothing compiles to one rule per node, as before', () => {
   const css = compileNodeStyles([
     { id: 'plain', type: 'section', props: {}, styles: { base: { paddingTop: 32, radius: 8 } } },
@@ -2271,72 +2300,13 @@ test('a staff member\'s phone carries their department code when the data has on
   assert.equal((html.match(/data-bz-department/g) || []).length, 1);
 });
 
-test('post-feed renders snippets, hides when empty, and pages', () => {
-  const feed = (config, snapshot, ctx = CTX) =>
-    renderDocument(
-      {
-        nodes: [
-          {
-            id: 's',
-            type: 'section',
-            props: {},
-            children: [
-              {
-                id: 'r',
-                type: 'row',
-                props: {},
-                children: [
-                  {
-                    id: 'c',
-                    type: 'column',
-                    props: { span: 12 },
-                    children: [{ id: 'w', type: 'widget', props: { widget: 'post-feed', config, snapshot } }],
-                  },
-                ],
-              },
-            ],
-          },
-        ],
-      },
-      ctx,
-    );
-
-  const post = {
-    slug: 'a',
-    href: '/blog/a',
-    title: 'A post',
-    excerpt: 'Short.',
-    date: '2026-10-28',
-    image: null,
-    tags: [
-      { label: 'Sleeper', href: '/blog/tag/sleeper' },
-      { label: 'Day Cab', href: '/blog/tag/day-cab' },
-    ],
-  };
-  const full = feed({ heading: 'Latest' }, { heading: 'Latest', posts: [post], page: 1, pageCount: 1, viewAllHref: '/blog' });
-  assert.match(full, /class="bz-card__t" href="\/blog\/a"/);
-  assert.match(full, /href="\/blog\/tag\/sleeper"/);
-  assert.match(full, /Oct 28, 2026/);
-  assert.match(full, /View all posts/);
-
-  const paged = feed({}, { posts: [post], page: 2, pageCount: 3, viewAllHref: null });
-  assert.match(paged, /\?page=1/);
-  assert.match(paged, /\?page=3/);
-  assert.doesNotMatch(paged, /View all posts/);
-
-  // The Carousel layout declares the behaviour and brings its own previous/next controls.
-  const car = feed({ layout: 'carousel' }, { posts: [post], page: 1, pageCount: 1, viewAllHref: null });
-  assert.match(car, /data-bz-behavior="carousel"/);
-  assert.match(car, /data-bz-part="prev"/);
-  assert.match(car, /data-bz-part="next"/);
-  assert.doesNotMatch(full, /data-bz-behavior/);
-
-  // Nothing live: the section is hidden, not drawn empty.
-  assert.match(feed({}, { posts: [] }), /data-bz-widget="post-feed"[^>]*hidden/);
-  // The Blog tag template keeps an explanation instead.
-  assert.match(feed({ emptyMessage: 'No posts tagged here' }, { posts: [] }), /No posts tagged here/);
-  // Before the browser has read the address there is nothing true to say, so it stays hidden.
-  assert.match(feed({ emptyMessage: 'No posts tagged {tag}' }, null), /data-bz-widget="post-feed"[^>]*hidden/);
+test('a retired post widget left on a page draws nothing', () => {
+  // Posts are files again; a /blog page made while the live-post widgets existed may still
+  // place one, and it must not print the widget's name on the live site.
+  for (const widget of ['post-feed', 'post-article']) {
+    const html = renderDocument({ nodes: [{ id: 'w', type: 'widget', props: { widget, config: { heading: 'Latest' } } }] }, CTX);
+    assert.doesNotMatch(html, /post-feed|post-article|Latest/);
+  }
 });
 
 test('hours renders one table per public department', () => {
