@@ -1,11 +1,45 @@
 {
   "mode": "opt-out",
-  "version": 1,
+  "version": 2,
   "expiryDays": 365,
   "categories": [
+    "functional",
     "analytics",
     "marketing"
   ],
+  "text": {
+    "title": "We value your privacy",
+    "body": "We use essential cookies and similar technologies to operate, secure, and provide core website features. These technologies remain active because they are necessary for the website to function. With your permission, we also use optional technologies to analyze website traffic, personalize content, and support advertising. Select Accept All to allow optional technologies, Reject All to use only those necessary for website functionality, or Customize to manage your preferences.",
+    "acceptAll": "Accept All",
+    "rejectAll": "Reject All",
+    "preferences": "Customize",
+    "save": "Save My Preferences",
+    "preferencesTitle": "Customize Consent Preferences",
+    "prefsIntro": "We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below.",
+    "settingsButton": "Manage consent",
+    "policyLabel": "Privacy Policy",
+    "gpcConfirmation": "Your Global Privacy Control opt-out signal was detected and honored.",
+    "dnsLabel": "Do Not Sell or Share My Personal Information",
+    "dnsConfirmation": "You have opted out of the sale/sharing of your personal information."
+  },
+  "categoryText": {
+    "essential": {
+      "label": "Necessary",
+      "description": "Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data."
+    },
+    "functional": {
+      "label": "Functional",
+      "description": "Functional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features."
+    },
+    "analytics": {
+      "label": "Analytics",
+      "description": "Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics such as the number of visitors, bounce rate, traffic source, etc."
+    },
+    "marketing": {
+      "label": "Advertisement",
+      "description": "Advertisement cookies are used to provide visitors with customized advertisements based on the pages you visited previously and to analyze the effectiveness of the ad campaigns."
+    }
+  },
   "revisitButton": true,
   "showReject": true,
   "showPreferences": true,
@@ -22,105 +56,17 @@
   "position": "bottom",
   "theme": "light",
   "revisitPosition": "bottom-left",
-  "primaryColor": "#ff7144",
+  "primaryColor": "#0a3d70",
   "buttonTextColor": "#ffffff",
   "textColor": "#0f0f0f",
   "backgroundColor": "#ffffff",
   "fontFamily": "INTL Text",
-  "fontSize": 16,
+  "fontSize": 14,
   "defaultOn": [],
   "necessaryCategories": [],
   "cookies": [
     {
-      "id": "ck_bz_consent",
-      "name": "bz_consent",
-      "domain": "",
-      "duration": "1 year",
-      "description": "Stores the visitor's cookie consent choices for this site.",
-      "category": "essential",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_bz_vid",
-      "name": "bz_vid",
-      "domain": "",
-      "duration": "1 year",
-      "description": "Identifies a returning visitor so this site can count unique visits.",
-      "category": "analytics",
-      "pattern": "",
-      "httpOnly": true,
-      "enabled": true
-    },
-    {
-      "id": "ck_bz_sid",
-      "name": "bz_sid",
-      "domain": "",
-      "duration": "30 minutes",
-      "description": "Groups the pages a visitor views in one visit.",
-      "category": "analytics",
-      "pattern": "",
-      "httpOnly": true,
-      "enabled": true
-    },
-    {
-      "id": "ck_ga",
-      "name": "_ga",
-      "domain": ".google-analytics.com",
-      "duration": "2 years",
-      "description": "Google Analytics cookie used to distinguish unique users.",
-      "category": "analytics",
-      "pattern": "google-analytics.com|googletagmanager.com|analytics.google.com|stats.g.doubleclick.net",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_gid",
-      "name": "_gid",
-      "domain": ".google-analytics.com",
-      "duration": "1 day",
-      "description": "Google Analytics cookie used to distinguish users.",
-      "category": "analytics",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_hjsessionuser",
-      "name": "_hjSessionUser",
-      "domain": ".hotjar.com",
-      "duration": "1 year",
-      "description": "Hotjar cookie set when a user first lands on a page.",
-      "category": "analytics",
-      "pattern": "hotjar.com",
-      "httpOnly": false,
-      "enabled": false
-    },
-    {
-      "id": "ck_fbp",
-      "name": "_fbp",
-      "domain": "",
-      "duration": "3 months",
-      "description": "Meta (Facebook) Pixel cookie used to deliver and measure advertising.",
-      "category": "marketing",
-      "pattern": "connect.facebook.net|facebook.com/tr",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_gcl_au",
-      "name": "_gcl_au",
-      "domain": "",
-      "duration": "3 months",
-      "description": "Google Ads / DoubleClick conversion cookie.",
-      "category": "marketing",
-      "pattern": "googleadservices.com|googlesyndication.com|doubleclick.net|google.com/ads",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_uag4lmw6",
+      "id": "ck_6a6b1a00c18b4",
       "name": "PHPSESSID",
       "domain": "",
       "duration": "session",
@@ -131,7 +77,161 @@
       "enabled": true
     },
     {
-      "id": "ck_iy9euwx8",
+      "id": "ck_6a6b1a48f41d1",
+      "name": "__Secure-YEC",
+      "domain": ".youtube.com",
+      "duration": "past",
+      "description": "YouTube sets this cookie to stores the user's video player preferences using embedded YouTube video",
+      "category": "functional",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1a635ce4f",
+      "name": "TS01*",
+      "domain": ".paycomonline.net",
+      "duration": "Session",
+      "description": "Wix sets this cookie for security and anti-fraud purposes.",
+      "category": "essential",
+      "pattern": "static.parastorage.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1a8449fee",
+      "name": "XSRF-TOKEN",
+      "domain": ".paycomonline.net",
+      "duration": "past",
+      "description": "This cookie enhances visitor browsing security by preventing cross-site request forgery.",
+      "category": "essential",
+      "pattern": "static.parastorage.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1aaaa5a33",
+      "name": "VISITOR_PRIVACY_METADATA",
+      "domain": ".youtube.com",
+      "duration": "6 months",
+      "description": "YouTube sets this cookie to manage feature rollout and experimentation. It helps Google control which new features or interface changes are shown to users as part of testing and staged rollouts, ensuring consistent experience for a given user during an experiment.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1ad127c54",
+      "name": "YSC",
+      "domain": ".youtube.com",
+      "duration": "Session",
+      "description": "YSC cookie is set by Youtube and is used to track the views of embedded videos on Youtube pages.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1af77274f",
+      "name": "VISITOR_INFO1_LIVE",
+      "domain": ".youtube.com",
+      "duration": "6 months",
+      "description": "A cookie set by YouTube to measure bandwidth that determines whether the user gets the new or old player interface.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1b1ee5743",
+      "name": "yt-remote-connected-devices",
+      "domain": "youtube.com",
+      "duration": "Never Expires",
+      "description": "YouTube sets this cookie to store the user's video preferences using embedded YouTube videos.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1b41f1d78",
+      "name": "ytidb::LAST_RESULT_ENTRY_KEY",
+      "domain": ".youtube.com",
+      "duration": "Never Expires",
+      "description": "The cookie ytidb::LAST_RESULT_ENTRY_KEY is used by YouTube to store the last search result entry that was clicked by the user. This information is used to improve the user experience by providing more relevant search results in the future.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1b5f842a8",
+      "name": "yt-remote-device-id",
+      "domain": ".youtube.com",
+      "duration": "Never Expires",
+      "description": "YouTube sets this cookie to store the user's video preferences using embedded YouTube videos.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1b81dccf9",
+      "name": "yt-remote-session-name",
+      "domain": ".youtube.com",
+      "duration": "Session",
+      "description": "The yt-remote-session-name cookie is used by YouTube to store the user's video player preferences using embedded YouTube video.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1b9dd48c4",
+      "name": "yt-remote-fast-check-period",
+      "domain": ".youtube.com",
+      "duration": "Session",
+      "description": "The yt-remote-fast-check-period cookie is used by YouTube to store the user's video player preferences for embedded YouTube videos.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1bbf6f58d",
+      "name": "yt-remote-session-app",
+      "domain": ".youtube.com",
+      "duration": "Session",
+      "description": "The yt-remote-session-app cookie is used by YouTube to store user preferences and information about the interface of the embedded YouTube video player.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1bbfd2b85",
+      "name": "yt-remote-session-app",
+      "domain": ".youtube.com",
+      "duration": "Session",
+      "description": "The yt-remote-session-app cookie is used by YouTube to store user preferences and information about the interface of the embedded YouTube video player.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1be144461",
+      "name": "yt-remote-cast-available",
+      "domain": ".youtube.com",
+      "duration": "Session",
+      "description": "The yt-remote-cast-installed cookie is used to store the user's video player preferences using embedded YouTube video.",
+      "category": "functional",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1bfbc895b",
       "name": "cookie-law-info",
       "domain": "",
       "duration": "1 years",
@@ -142,12 +242,56 @@
       "enabled": true
     },
     {
-      "id": "ck_dgx2hba8",
+      "id": "ck_6a6b1c1b4d174",
       "name": "_ckyGcm",
       "domain": "",
       "duration": "1 years",
       "description": "Stores the Google Consent Mode state used by Buzznerd consent.",
       "category": "essential",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1e5b2416c",
+      "name": "_ga_*",
+      "domain": "",
+      "duration": "",
+      "description": "Google Analytics sets this cookie to store and count page views.",
+      "category": "analytics",
+      "pattern": "google-analytics.com|googletagmanager.com/gtag/js",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a6b1e7899ac4",
+      "name": "_ga",
+      "domain": "",
+      "duration": "",
+      "description": "Google Analytics sets this cookie to calculate visitor, session and campaign data and track site usage for the site's analytics report. The cookie stores information anonymously and assigns a randomly generated number to recognise unique visitors.",
+      "category": "analytics",
+      "pattern": "google-analytics.com|googletagmanager.com/gtag/js",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a72316fb6b8d",
+      "name": "_fbp",
+      "domain": "",
+      "duration": "3 months",
+      "description": "",
+      "category": "marketing",
+      "pattern": "connect.facebook.net|facebook.com/tr",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_6a734ee35209b",
+      "name": "NID",
+      "domain": "",
+      "duration": "",
+      "description": "Stores user preferences and supports Google services such as Maps, reCAPTCHA, or embedded content. May also be used for ad personalization depending on context.",
+      "category": "marketing",
       "pattern": "",
       "httpOnly": false,
       "enabled": true
