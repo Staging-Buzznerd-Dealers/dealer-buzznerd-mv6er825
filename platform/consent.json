@@ -97,17 +97,6 @@
       "pattern": "connect.facebook.net|facebook.com/tr",
       "httpOnly": false,
       "enabled": true
-    },
-    {
-      "id": "ck_6a734ee35209b",
-      "name": "NID",
-      "domain": "",
-      "duration": "",
-      "description": "Stores user preferences and supports Google services such as Maps, reCAPTCHA, or embedded content. May also be used for ad personalization depending on context.",
-      "category": "marketing",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
     }
   ]
 }
