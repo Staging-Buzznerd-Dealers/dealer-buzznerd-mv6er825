@@ -233,6 +233,19 @@
     return a;
   }
 
+  /* The US opt-out notice carries the "Do Not Sell or Share" link itself, as
+   * the common consent tools' US banner does; the dealer's footer link (the
+   * `#do-not-sell` hook) is still expected. Shown under opt-out only, and only
+   * while the dealer has the opt-out on. A click is handled by the page-wide
+   * hook in `bindPage`, like any other do-not-sell link. */
+  function dnsLink() {
+    if (C.mode !== 'opt-out' || !C.dns.enabled) return null;
+    var a = el('a', 'bz-consent__policy', T.dnsLabel);
+    a.href = '#do-not-sell';
+    a.setAttribute('data-bz-do-not-sell', '');
+    return a;
+  }
+
   function buildRoot() {
     root = el('div', 'bz-consent-root bz-theme-' + C.theme);
     root.id = 'bz-consent-root';
@@ -257,6 +270,11 @@
     paragraphs(message, T.body);
     var link = policyLink();
     if (link) message.appendChild(link);
+    var dns = dnsLink();
+    if (dns) {
+      if (link) message.appendChild(document.createTextNode(' '));
+      message.appendChild(dns);
+    }
     body.appendChild(message);
 
     var actions = el('div', 'bz-consent__actions');

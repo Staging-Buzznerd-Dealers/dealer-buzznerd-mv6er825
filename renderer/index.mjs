@@ -228,7 +228,10 @@
 // settings" link is on the page; the consent log carries the settings version and GPC. After
 // every choice the banner POSTs to the storefront's /api/consent-sync (config `syncUrl`), which
 // expires the HttpOnly bn_* cookies the visitor no longer allows.
-export const RENDERER_VERSION = '4.30.0';
+// 4.30.1 — under opt-out, the consent banner's notice carries the "Do Not Sell or Share" link
+// (text key dnsLabel) beside the policy link, as the common consent tools' US banner does. It
+// shows only while the dealer's Do Not Sell opt-out is on, and acts like the #do-not-sell hook.
+export const RENDERER_VERSION = '4.30.1';
 
 export {
   LOCATION_SOURCE,
