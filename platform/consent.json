@@ -66,105 +66,6 @@
   "necessaryCategories": [],
   "cookies": [
     {
-      "id": "ck_6a6b1a00c18b4",
-      "name": "PHPSESSID",
-      "domain": "",
-      "duration": "session",
-      "description": "This cookie is native to PHP applications. The cookie stores and identifies a user's unique session ID to manage user sessions on the website. The cookie is a session cookie and will be deleted when all the browser windows are closed.",
-      "category": "essential",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1a48f41d1",
-      "name": "__Secure-YEC",
-      "domain": ".youtube.com",
-      "duration": "past",
-      "description": "YouTube sets this cookie to stores the user's video player preferences using embedded YouTube video",
-      "category": "functional",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1a635ce4f",
-      "name": "TS01*",
-      "domain": ".paycomonline.net",
-      "duration": "Session",
-      "description": "Wix sets this cookie for security and anti-fraud purposes.",
-      "category": "essential",
-      "pattern": "static.parastorage.com",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1a8449fee",
-      "name": "XSRF-TOKEN",
-      "domain": ".paycomonline.net",
-      "duration": "past",
-      "description": "This cookie enhances visitor browsing security by preventing cross-site request forgery.",
-      "category": "essential",
-      "pattern": "static.parastorage.com",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1aaaa5a33",
-      "name": "VISITOR_PRIVACY_METADATA",
-      "domain": ".youtube.com",
-      "duration": "6 months",
-      "description": "YouTube sets this cookie to manage feature rollout and experimentation. It helps Google control which new features or interface changes are shown to users as part of testing and staged rollouts, ensuring consistent experience for a given user during an experiment.",
-      "category": "functional",
-      "pattern": "youtube.com",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1ad127c54",
-      "name": "YSC",
-      "domain": ".youtube.com",
-      "duration": "Session",
-      "description": "YSC cookie is set by Youtube and is used to track the views of embedded videos on Youtube pages.",
-      "category": "functional",
-      "pattern": "youtube.com",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1af77274f",
-      "name": "VISITOR_INFO1_LIVE",
-      "domain": ".youtube.com",
-      "duration": "6 months",
-      "description": "A cookie set by YouTube to measure bandwidth that determines whether the user gets the new or old player interface.",
-      "category": "functional",
-      "pattern": "youtube.com",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1bfbc895b",
-      "name": "cookie-law-info",
-      "domain": "",
-      "duration": "1 years",
-      "description": "Stores the user's cookie consent preferences.",
-      "category": "essential",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a6b1c1b4d174",
-      "name": "_ckyGcm",
-      "domain": "",
-      "duration": "1 years",
-      "description": "Stores the Google Consent Mode state used by Buzznerd consent.",
-      "category": "essential",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
       "id": "ck_6a6b1e5b2416c",
       "name": "_ga_*",
       "domain": "",
@@ -194,28 +95,6 @@
       "description": "",
       "category": "marketing",
       "pattern": "connect.facebook.net|facebook.com/tr",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_6a734ee35209b",
-      "name": "NID",
-      "domain": "",
-      "duration": "",
-      "description": "Stores user preferences and supports Google services such as Maps, reCAPTCHA, or embedded content. May also be used for ad personalization depending on context.",
-      "category": "marketing",
-      "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_zjos7mkh",
-      "name": "test",
-      "domain": "",
-      "duration": "",
-      "description": "",
-      "category": "essential",
-      "pattern": "https://tagging-staging.shiftdigitalapps.io/scripts/sdim.js?containerId=INTERNATIONALMOTORS&dl=sdim",
       "httpOnly": false,
       "enabled": true
     }
