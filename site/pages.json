@@ -137,7 +137,7 @@
     "title": "Create A Team",
     "path": "/create-a-team",
     "out": "create-a-team/index.html",
-    "status": "draft",
+    "status": "published",
     "seo": {
       "ogImage": null,
       "noindex": false
