@@ -111,5 +111,22 @@
       "utilityNav": null
     },
     "pageType": "Blog"
+  },
+  {
+    "slug": "create-a-staff",
+    "dir": "create-a-staff",
+    "title": "Create A Staff",
+    "path": "/create-a-staff",
+    "out": "create-a-staff/index.html",
+    "status": "draft",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]
