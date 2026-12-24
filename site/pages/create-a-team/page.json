@@ -39,7 +39,9 @@
                   "type": "widget",
                   "props": {
                     "widget": "staff",
-                    "config": {},
+                    "config": {
+                      "heading": "Team members"
+                    },
                     "snapshot": {
                       "staff": []
                     }
