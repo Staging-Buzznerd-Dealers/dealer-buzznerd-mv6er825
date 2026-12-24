@@ -130,5 +130,22 @@
       "utilityNav": null
     },
     "description": "Post"
+  },
+  {
+    "slug": "create-a-team",
+    "dir": "create-a-team",
+    "title": "Create A Team",
+    "path": "/create-a-team",
+    "out": "create-a-team/index.html",
+    "status": "draft",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "team-section",
+      "type": "section",
+      "props": {
+        "background": "none",
+        "paddingY": 7,
+        "width": "boxed"
+      },
+      "children": [
+        {
+          "id": "team-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "team-column",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "team-heading",
+                  "type": "heading",
+                  "props": {
+                    "text": "Meet Our Team",
+                    "headingLevel": 1,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "team-widget",
+                  "type": "widget",
+                  "props": {
+                    "widget": "staff",
+                    "config": {}
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
