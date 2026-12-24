@@ -39,7 +39,10 @@
                   "type": "widget",
                   "props": {
                     "widget": "staff",
-                    "config": {}
+                    "config": {},
+                    "snapshot": {
+                      "staff": []
+                    }
                   }
                 }
               ]
